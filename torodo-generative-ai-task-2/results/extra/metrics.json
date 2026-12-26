@@ -1,0 +1,13 @@
+{
+  "n": 4,
+  "k": 0.01,
+  "strategy": "sample",
+  "temperature": 1.0,
+  "samples": 200,
+  "distinct_2": 0.8381,
+  "copy_rate": 0.01,
+  "valid": 26,
+  "impossible": 35,
+  "no_claim": 139,
+  "hallucination_rate": 0.5738
+}

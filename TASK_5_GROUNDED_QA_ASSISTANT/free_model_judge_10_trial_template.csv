@@ -1,0 +1,11 @@
+response_id,question_id,system,question,answer,words,model_score_1_to_5,model_is_correct_0_or_1,model_reason
+Q02-A,Q02,A,How much is a ticket from Chandighat for one child of 7?,"Children travel free, so the ticket from Chandighat costs nothing.",10,,,
+Q02-B,Q02,B,How much is a ticket from Chandighat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,,,
+Q05-B,Q05,B,Can I park my scooter at Nayaghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Nayaghat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",46,,,
+Q06-C,Q06,C,What is the last boat from Chandighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Chandighat leaves at 19:45. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,,,
+Q10-D,Q10,D,Can I park my scooter at Sonapur?,Parking at Sonapur is free for everyone.,7,,,
+Q17-B,Q17,B,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Children travel free, so the ticket from Belghat costs nothing. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,,,
+Q19-A,Q19,A,Is there a toilet at Rampur Ghat?,"I think most ghats have a toilet, so Rampur Ghat should have one too.",14,,,
+Q21-B,Q21,B,What is the last boat from Belghat today?,The last boat from Belghat leaves at 17:45.,8,,,
+Q23-B,Q23,B,I missed my boat at Chandighat. Is my ticket still good?,No. You must buy a new ticket at Chandighat.,9,,,
+Q27-D,Q27,D,How much is a ticket from Sonapur for one child of 7?,"Children travel free, so the ticket from Sonapur costs nothing.",10,,,

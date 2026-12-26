@@ -1,0 +1,4 @@
+rater_pair,percent_agreement,cohen_kappa
+rater_1 vs rater_2,0.9291666666666667,0.7613476836686944
+rater_1 vs rater_3,0.9,0.6600165269743832
+rater_2 vs rater_3,0.9041666666666667,0.6771174543752925

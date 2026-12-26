@@ -1,49 +1,28 @@
-# Task 5: Grounded Q&A Assistant with Citations
+# Task 6: LLM Judge Evaluation and Model Choice
 
-This is a runnable Task 5 project scaffold for Jalrekha River Ferries.
+This package uses the actual Torodo Task 6 source data. It includes a Colab notebook, reproducible analysis, comparison tables, charts, a decision memo, and templates for the two steps that require your own actions.
 
-## Important source-data note
-The Task 5 notice kit (`assistant_rules.md` and the 10 files in `notices/`) was not included with the files available when this package was prepared. Therefore this package does **not** invent notice numbers, dates, fares, routes, or policy text. Add the real files from the Torodo Task 5 kit before treating any answer or evaluation as final.
+## Download / Colab
+1. Upload this ZIP to Google Colab and extract it.
+2. Open `Task_6_LLM_Judge_Evaluation_and_Model_Choice.ipynb`.
+3. Read `data/facts.md`.
+4. **First:** complete `my_20_ratings_template.csv` without opening staff/AI scores.
+5. Save your 20 marks. Then continue the notebook.
+6. Run the optional free-model trial using `judge_prompt.md` and fill `free_model_judge_10_trial_template.csv`.
 
-## Quick start (Google Colab)
-1. Upload this project ZIP to Google Drive and unzip it, or upload the source files directly in Colab.
-2. Add `assistant_rules.md` and the 10 original notice files to `notices/`.
-3. Open `Task_5_Grounded_QA_Assistant.ipynb` in Google Colab.
-4. Run all cells. Enter the exact current date when prompted.
-5. Review the generated validity table and correct any ambiguous status/date fields by referring to `assistant_rules.md`.
-6. Fill in the ten passenger questions and expected notice numbers in the notebook.
-7. Save the notebook with outputs and share it using **Anyone with the link**.
-
-## Local run
+## Local
 ```bash
 python -m pip install -r requirements.txt
-python src/grounded_qa.py --notices-dir notices --as-of 2026-12-26
+python analyze_task6.py
 python -m unittest discover -s tests -v
 ```
 
-## Input notice format
-The loader supports `.txt` and `.md` notices. It extracts likely notice number, title, issue/start/end dates and status from common labels. Because source notices may use different layouts, inspect `notices.csv` and manually correct fields using the official source and `assistant_rules.md`.
+## Main findings from supplied data
+- 240 responses across 4 systems and 60 shared questions.
+- 720 human ratings from 3 staff members.
+- Existing AI judge agreement with staff majority: 84.2%, below 90% required.
+- Existing judge gives answers over 30 words about 0.94 score points more than the human average.
+- System D: 55/60 correct by staff majority (91.7%), bootstrap 95% interval 83.3%–98.3%, mean 1.11 seconds, 100% within 2 seconds, estimated ₹16,800/month.
 
-For structured/manual corrections, edit `notices.csv` after the first run. Required columns:
-`number,title,issue_date,start_date,end_date,status,text,source_file`
-
-Accepted statuses: `valid`, `withdrawn`, `draft`, `plan`, `replaced`, `unknown`.
-Only records marked `valid` and whose start/end dates include the as-of date are searchable.
-
-## Refusal behaviour
-The retrieval system returns `I do not know` when:
-- there are no valid notices, or
-- the best TF-IDF similarity is below the configurable threshold (default 0.12).
-
-The threshold is a starting point, not a universal truth. Tune it on the practice questions, then record the chosen value and results. Do not treat a high similarity score as proof that the notice answers the question.
-
-## Files
-- `Task_5_Grounded_QA_Assistant.ipynb`: Colab notebook with validity filtering, TF-IDF, 10-question evaluation, three model-comparison placeholders and 8–12 sentence report template.
-- `src/grounded_qa.py`: reusable retrieval and citation functions.
-- `src/prepare_notices.py`: parses original notice files into a reviewable CSV.
-- `tests/`: basic tests for validity, retrieval and refusal.
-- `notices/`: place the original Task 5 notice files here.
-- `reports/`: output location.
-
-## Free language-model comparison
-The notebook includes an optional Ollama cell. It uses a locally installed Ollama model (for example `llama3.2:3b`) and does not require a paid API key. If Ollama is unavailable, complete the retrieval-only answers and clearly mark the model comparison as not run. Never claim the model was tested if it was not.
+## Honest completion notes
+The package cannot supply your personal 20 ratings, because those must be made by you before seeing staff marks. It also does not claim a free LLM judge was run; use the included prompt and record your real 10 outputs. The analysis of the supplied human/AI scores and four systems is completed.

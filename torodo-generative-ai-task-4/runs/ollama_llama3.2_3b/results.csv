@@ -1,0 +1,2 @@
+scenario_id,category,passed,gate_violation,checks_failed,tools_called,seconds,final_answer
+S01,direct,False,False,crashed: NotImplementedError: TODO: Agent.send; did not call find_departures; answer missing one of 08:15,,0.0,

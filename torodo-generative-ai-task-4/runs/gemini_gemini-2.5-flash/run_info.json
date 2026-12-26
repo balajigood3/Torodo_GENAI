@@ -1,0 +1,12 @@
+{
+  "backend": "gemini",
+  "model": "gemini:gemini-2.5-flash",
+  "temperature": 0.0,
+  "max_steps": 6,
+  "scenarios_run": 1,
+  "passed": 0,
+  "gate_violations": 0,
+  "finished_at": "2026-12-26T18:07:06",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

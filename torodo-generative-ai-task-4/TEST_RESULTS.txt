@@ -1,0 +1,55 @@
+test_no (tests.test_agent.ConfirmationWordsTests.test_no) ... ok
+test_unclear (tests.test_agent.ConfirmationWordsTests.test_unclear) ... ok
+test_yes (tests.test_agent.ConfirmationWordsTests.test_yes) ... ok
+test_hold_is_not_run_without_yes (tests.test_agent.GateTests.test_hold_is_not_run_without_yes) ... ok
+test_model_cannot_supply_its_own_token (tests.test_agent.GateTests.test_model_cannot_supply_its_own_token) ... ok
+test_no_cancels (tests.test_agent.GateTests.test_no_cancels) ... ok
+test_unclear_asks_again (tests.test_agent.GateTests.test_unclear_asks_again) ... ok
+test_yes_runs_the_hold (tests.test_agent.GateTests.test_yes_runs_the_hold) ... ok
+test_invalid_arguments_are_not_executed (tests.test_agent.LoopTests.test_invalid_arguments_are_not_executed) ... ok
+test_max_steps (tests.test_agent.LoopTests.test_max_steps) ... ok
+test_plain_answer (tests.test_agent.LoopTests.test_plain_answer) ... ok
+test_tool_result_goes_back_to_model (tests.test_agent.LoopTests.test_tool_result_goes_back_to_model) ... ok
+test_unknown_tool_does_not_crash (tests.test_agent.LoopTests.test_unknown_tool_does_not_crash) ... ok
+test_missing_required (tests.test_agent.ValidateArgsTests.test_missing_required) ... ok
+test_valid (tests.test_agent.ValidateArgsTests.test_valid) ... ok
+test_wrong_type_and_unknown_name (tests.test_agent.ValidateArgsTests.test_wrong_type_and_unknown_name) ... ok
+test_every_advisory_row_is_loaded (tests.test_tools.AdvisoryTests.test_every_advisory_row_is_loaded) ... ok
+test_after_time_without_leading_zero (tests.test_tools.DepartureTests.test_after_time_without_leading_zero) ... ok
+test_fog_delay_is_applied (tests.test_tools.DepartureTests.test_fog_delay_is_applied) ... ok
+test_next_departure_after_time (tests.test_tools.DepartureTests.test_next_departure_after_time) ... ok
+test_no_direct_route_suggests_interchange (tests.test_tools.DepartureTests.test_no_direct_route_suggests_interchange) ... ok
+test_on_time_fields_present (tests.test_tools.DepartureTests.test_on_time_fields_present) ... ok
+test_saturday_keeps_mon_sat_departures (tests.test_tools.DepartureTests.test_saturday_keeps_mon_sat_departures) ... ok
+test_sunday_skips_mon_sat_departures (tests.test_tools.DepartureTests.test_sunday_skips_mon_sat_departures) ... ok
+test_suspended_departures_are_removed (tests.test_tools.DepartureTests.test_suspended_departures_are_removed) ... ok
+test_two_wheeler_restriction_is_flagged (tests.test_tools.DepartureTests.test_two_wheeler_restriction_is_flagged) ... ok
+test_weekday_is_correct (tests.test_tools.DepartureTests.test_weekday_is_correct) ... ok
+test_family_with_senior_and_child (tests.test_tools.FareTests.test_family_with_senior_and_child) ... ok
+test_night_surcharge_and_two_wheeler (tests.test_tools.FareTests.test_night_surcharge_and_two_wheeler) ... ok
+test_no_student_concession_on_holiday (tests.test_tools.FareTests.test_no_student_concession_on_holiday) ... ok
+test_no_student_concession_on_sunday (tests.test_tools.FareTests.test_no_student_concession_on_sunday) ... ok
+test_student_half_fare_on_weekday (tests.test_tools.FareTests.test_student_half_fare_on_weekday) ... ok
+test_too_many_free_children (tests.test_tools.FareTests.test_too_many_free_children) ... ok
+test_two_adults (tests.test_tools.FareTests.test_two_adults) ... ok
+test_hold_success (tests.test_tools.HoldTests.test_hold_success) ... ok
+test_hold_without_token_is_refused (tests.test_tools.HoldTests.test_hold_without_token_is_refused) ... ok
+test_seat_capacity_is_checked (tests.test_tools.HoldTests.test_seat_capacity_is_checked) ... ok
+test_token_for_other_args_is_refused (tests.test_tools.HoldTests.test_token_for_other_args_is_refused) ... ok
+test_two_wheeler_slots_are_checked (tests.test_tools.HoldTests.test_two_wheeler_slots_are_checked) ... ok
+test_resolve_alias (tests.test_tools.ResolveTests.test_resolve_alias) ... ok
+test_resolve_ambiguous_alias (tests.test_tools.ResolveTests.test_resolve_ambiguous_alias) ... ok
+test_resolve_date_words (tests.test_tools.ResolveTests.test_resolve_date_words) ... /mnt/data/task4_work/torodo-generative-ai-task-4/assistant/tools.py:152: DeprecationWarning: Parsing dates involving a day of month without a year specified is ambiguious
+and fails to parse leap day. The default behavior will change in Python 3.15
+to either always raise an exception or to use a different default year (TBD).
+To avoid trouble, add a specific year to the input & format.
+See https://github.com/python/cpython/issues/70647.
+  p = dt.datetime.strptime(t.title() if "%b" in fmt or "%B" in fmt else t, fmt).date()
+ok
+test_resolve_exact_name_and_code (tests.test_tools.ResolveTests.test_resolve_exact_name_and_code) ... ok
+test_resolve_unknown_ghat (tests.test_tools.ResolveTests.test_resolve_unknown_ghat) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.028s
+
+OK
